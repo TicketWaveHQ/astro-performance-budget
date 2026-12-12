@@ -34,7 +34,7 @@ Commit the three files and open a pull request. The **Assert performance budget*
 - **[`BUDGETS.md`](./BUDGETS.md)** - every number explained, with guidance on when and how to move it.
 - **`test/fixture/`** and **`.github/workflows/ci.yml`** - how this repository tests itself (see [How this repository is tested](#how-this-repository-is-tested)).
 
-Built and maintained by [TicketWave HQ](https://ticketwavehq.com). [VerySEOly](https://veryseoly.com) holds the sites it builds to this budget, so a regression fails the pull request rather than reaching a visitor.
+Built and maintained by [TicketWave HQ](https://ticketwavehq.com). [Dacros](https://dacros.com) (formerly VerySEOly) holds the sites it builds to this budget, so a regression fails the pull request rather than reaching a visitor.
 
 ## Why a performance budget
 
@@ -167,7 +167,7 @@ This repository has no Astro site, so its own CI ([`.github/workflows/ci.yml`](.
 
 ## Related work
 
-- **[VerySEOly](https://veryseoly.com)** - websites built and run for UK businesses, held to this budget as standard rather than as an afterthought.
+- **[Dacros](https://dacros.com)** - websites built and run for UK businesses, held to this budget as standard rather than as an afterthought.
 - **[TicketWave HQ, Digital practice](https://ticketwavehq.com/practices/digital)** - the practice this budget belongs to.
 - **[TicketWaveHQ/website-care-checklist](https://github.com/TicketWaveHQ/website-care-checklist)** - the monthly care checklist, including a Lighthouse run against the live site.
 
@@ -177,7 +177,7 @@ Issues and pull requests are welcome, especially real-world budget numbers from 
 
 ## Author
 
-Written and maintained by [Jordan Gilbert](https://veryseoly.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)).
+Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)).
 
 ## License
 
