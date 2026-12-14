@@ -11,10 +11,10 @@ authors:
     website: "https://dacros.com/jordan"
 contact:
   - name: "TicketWave HQ Ltd"
-    website: "https://ticketwavehq.com"
+    website: "https://dacros.com/about"
     email: hello@ticketwavehq.com
 repository-code: "https://github.com/TicketWaveHQ/astro-performance-budget"
-url: "https://ticketwavehq.com/practices/digital"
+url: "https://dacros.com/about"
 license: MIT
 version: "1.0.0"
 date-released: "2026-11-10"
